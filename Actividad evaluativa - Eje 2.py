@@ -22,7 +22,7 @@ class ArbolBinario:
         return nodo
 
     # Visualice el árbol en orden.
-    def Enorden(self):
+    def EnOrden(self):
         self._orden(self.raiz)
         print()
 
